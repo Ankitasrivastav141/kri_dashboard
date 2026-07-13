@@ -1,5 +1,7 @@
 # Business KRI Dashboard
 
+**Live App **- https://kridashboard-b5miwtjzznrwfghvbgyqyx.streamlit.app/
+
 An interactive **Key Risk Indicator (KRI)** dashboard built with Streamlit and Plotly.
 Unlike a KPI dashboard (which tracks performance), this dashboard tracks **risk exposure**
 across revenue stability, customer churn, receivables/cash flow, profit margin stability,
